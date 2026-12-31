@@ -20,7 +20,7 @@ md("""
 # Validação da Mistura de Especialistas com RoBERTa (GPU)
 
 Complemento do artigo *Validação de uma Mistura de Especialistas para classificação de issues no
-ecossistema Web3* ([repositório](https://github.com/karlaharyanna/Blockchain_IA)).
+ecossistema Web3* ([repositório](https://github.com/karlaharyanna/MoEWeb3BlockSet)).
 
 Este notebook roda a parte que exige GPU:
 
